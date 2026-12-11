@@ -6,7 +6,8 @@ name), each row linked to the app's listing in that country. <!-- rows -->381<!-
 showed them on **<!-- checked -->11 December 2026<!-- /checked -->** (between 22:46 and 23:13 UTC).
 
 The apps: Cleanup: Phone Storage Cleaner, Cleaner Kit, AI Cleaner, Cleaner Guru, Cleaner Neat, Swipewipe, Clever
-Cleaner and Boost Cleaner. The countries: the United States, the United Kingdom, Germany, France, Spain, Mexico, Italy,
+Cleaner and Boost Cleaner. Cleaner Guru and Cleaner Neat left the App Store before 11 December 2026: their rows keep
+the prices of 16 November 2026, the last time their listings showed. The countries: the United States, the United Kingdom, Germany, France, Spain, Mexico, Italy,
 the Netherlands, Sweden, Poland, Türkiye, Brazil, Portugal, Japan, South Korea, China mainland, Taiwan, Indonesia,
 Malaysia and Saudi Arabia.
 
@@ -65,6 +66,9 @@ https://spaceclear.app/iphone-cleaner-app-prices-by-country.
 
 ## Changelog
 
+- **2026-12-11 (re-read):** Every listing read again in all 20 countries. Clever Cleaner's lifetime price fell by about
+  half (US $39.99 to $19.99); Cleaner Kit's US item is now "Get Full Access" at $12.99; Cleaner Guru and Cleaner Neat
+  are gone from the App Store, so their rows keep the 16 November values.
 - **2026-12-11:** First publication, on GitHub and at spaceclear.app. Later changes come from the site; the commit
   history lists each one.
 - **2026-11-16:** Every listing read in all 20 countries; the page went live on spaceclear.app.
