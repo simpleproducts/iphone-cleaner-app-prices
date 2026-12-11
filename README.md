@@ -2,8 +2,8 @@
 
 One CSV: what the eight iPhone storage cleaner apps with the most US ratings list as in-app prices in 20 App Store countries, in
 local currency, one row per app, country and plan length (weekly, monthly, yearly, lifetime, or no length in the item's
-name), each row linked to the app's listing in that country. <!-- rows -->367<!-- /rows --> rows, as the listings
-showed them on **<!-- checked -->16 November 2026<!-- /checked -->** (between 22:46 and 23:13 UTC).
+name), each row linked to the app's listing in that country. <!-- rows -->381<!-- /rows --> rows, as the listings
+showed them on **<!-- checked -->11 December 2026<!-- /checked -->** (between 22:46 and 23:13 UTC).
 
 The apps: Cleanup: Phone Storage Cleaner, Cleaner Kit, AI Cleaner, Cleaner Guru, Cleaner Neat, Swipewipe, Clever
 Cleaner and Boost Cleaner. The countries: the United States, the United Kingdom, Germany, France, Spain, Mexico, Italy,
@@ -60,7 +60,7 @@ schedule, and the page shows it. We don't rate or rank the apps.
 "Spaceclear (spaceclear.app)" and link https://spaceclear.app/iphone-cleaner-app-prices-by-country. App names are
 trademarks of their owners.
 
-To cite it: Spaceclear, "iPhone cleaner app prices by country", listings read <!-- checked -->16 November 2026<!-- /checked -->,
+To cite it: Spaceclear, "iPhone cleaner app prices by country", listings read <!-- checked -->11 December 2026<!-- /checked -->,
 https://spaceclear.app/iphone-cleaner-app-prices-by-country.
 
 ## Changelog
