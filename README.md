@@ -3,7 +3,7 @@
 One CSV: what the eight iPhone storage cleaner apps with the most US ratings list as in-app prices in 20 App Store countries, in
 local currency, one row per app, country and plan length (weekly, monthly, yearly, lifetime, or no length in the item's
 name), each row linked to the app's listing in that country. <!-- rows -->381<!-- /rows --> rows, as the listings
-showed them on **<!-- checked -->11 December 2026<!-- /checked -->** (between 22:46 and 23:13 UTC).
+showed them on **<!-- checked -->11 December 2026<!-- /checked -->** (the UTC time of each read is in `checked_utc`).
 
 The apps: Cleanup: Phone Storage Cleaner, Cleaner Kit, AI Cleaner, Cleaner Guru, Cleaner Neat, Swipewipe, Clever
 Cleaner and Boost Cleaner. Cleaner Guru and Cleaner Neat left the App Store before 11 December 2026: their rows keep
@@ -35,7 +35,7 @@ Malaysia and Saudi Arabia.
 | `listing` | The app's listing in that storefront |
 | `checked` | The day the listing was read |
 | `checked_utc` | The time it was read, UTC |
-| `note` | `not available in this storefront` when the listing doesn't exist there (AI Cleaner and Cleaner Neat in China mainland); empty otherwise |
+| `note` | `not available in this storefront` when the listing doesn't exist there (AI Cleaner and Cleaner Neat in China mainland); `listing not found on <date>; prices as listed on <date>` for an app whose listing was found before but not on the day of the latest check (its prices and `checked` are from the earlier read); empty otherwise |
 
 ## Sources
 
