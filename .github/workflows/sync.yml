@@ -1,6 +1,8 @@
 # Once a month (and on demand), fetch the CSV the site serves and commit it here when it changed, with the README's
-# row count and newest check date (between its <!-- rows --> and <!-- checked --> markers). A changed header row, a
-# short file or a malformed date fails the run instead of committing: the README's column table would be out of date.
+# row count and newest check date (between its <!-- rows --> and <!-- checked --> markers), and CITATION.cff's
+# version (the newest check date) and date-released (the day of the sync). .zenodo.json and every other file stay as
+# they are. A changed header row, a short file or a malformed date fails the run instead of committing: the README's
+# column table would be out of date.
 name: Sync the CSV from the site
 
 on:
@@ -51,6 +53,11 @@ jobs:
           readme = re.sub(r"(<!-- checked -->).*?(<!-- /checked -->)",
                           lambda m: f"{m.group(1)}{newest.day} {newest:%B %Y}{m.group(2)}", readme)
           open("README.md", "w", encoding="utf-8").write(readme)
+          if new != old:
+              cff = open("CITATION.cff", encoding="utf-8").read()
+              cff = re.sub(r'(?m)^version: .*$', f'version: "{newest}"', cff)
+              cff = re.sub(r'(?m)^date-released: .*$', f'date-released: "{datetime.date.today()}"', cff)
+              open("CITATION.cff", "w", encoding="utf-8").write(cff)
           open(f"{tmp}/newest", "w").write(newest.isoformat())
           print(f"{len(body)} rows, newest check {newest}")
           PY
@@ -59,6 +66,6 @@ jobs:
           if git diff --quiet; then echo "Unchanged since the last sync: nothing to commit."; exit 0; fi
           git config user.name simpleproducts
           git config user.email 191932497+simpleproducts@users.noreply.github.com
-          git add "$FILE" README.md
+          git add "$FILE" README.md CITATION.cff
           git commit -m "Sync $FILE from $SOURCE (newest check $(cat "$RUNNER_TEMP/newest"))"
           git push

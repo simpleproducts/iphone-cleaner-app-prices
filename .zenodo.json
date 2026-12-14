@@ -1,0 +1,30 @@
+{
+  "title": "iPhone cleaner app prices in 20 App Store countries",
+  "upload_type": "dataset",
+  "description": "<p>In-app prices of the eight iPhone storage cleaner apps with the most US ratings in 20 App Store countries, in local currency: one row per app, country and plan length (weekly, monthly, yearly, lifetime, or no length in the item's name), with the lowest and highest price listed, each row linked to the app's listing in that country and dated. Read from the apps' public App Store listings; no currency was converted. Maintained by Simple Products, the makers of Spaceclear, a cleaner app, which is not in the file. CSV, UTF-8, one header row; the same file as https://spaceclear.app/iphone-cleaner-app-prices.csv.</p><p>The readable tables and how the data was collected: <a href=\"https://spaceclear.app/iphone-cleaner-app-prices-by-country\">https://spaceclear.app/iphone-cleaner-app-prices-by-country</a>. The columns are described in README.md.</p>",
+  "creators": [
+    {
+      "name": "Simple Products"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "App Store",
+    "in-app purchases",
+    "subscription pricing",
+    "price comparison",
+    "iPhone",
+    "iOS",
+    "storage cleaner apps",
+    "mobile apps"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://spaceclear.app/iphone-cleaner-app-prices-by-country",
+      "relation": "isDocumentedBy"
+    }
+  ],
+  "notes": "Under CC BY 4.0, credit \"Spaceclear (spaceclear.app)\" and link https://spaceclear.app/iphone-cleaner-app-prices-by-country. This file is maintained by Simple Products, the makers of Spaceclear, a cleaner app sold as a one-time purchase, so we have an interest in the result. Spaceclear isn't in the file. We don't rate or rank the apps. Check the listing in your own country before you buy or publish."
+}

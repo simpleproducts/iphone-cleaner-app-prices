@@ -1,0 +1,24 @@
+# Citation metadata (https://citation-file-format.github.io). When the monthly sync changes the CSV, it sets
+# `version` to the newest `checked` date in the file and `date-released` to the day of the sync.
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below. The CC BY 4.0 licence asks you to credit \"Spaceclear (spaceclear.app)\" and link https://spaceclear.app/iphone-cleaner-app-prices-by-country."
+type: dataset
+title: "iPhone cleaner app prices in 20 App Store countries"
+abstract: "In-app prices of the eight iPhone storage cleaner apps with the most US ratings in 20 App Store countries, in local currency: one row per app, country and plan length (weekly, monthly, yearly, lifetime, or no length in the item's name), with the lowest and highest price listed, each row linked to the app's listing in that country and dated. Read from the apps' public App Store listings; no currency was converted. Maintained by Simple Products, the makers of Spaceclear, a cleaner app, which is not in the file. CSV, UTF-8, one header row; the same file as https://spaceclear.app/iphone-cleaner-app-prices.csv."
+authors:
+  - name: "Simple Products"
+    website: "https://simpleproducts.studio"
+version: "2026-12-11"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://spaceclear.app/iphone-cleaner-app-prices-by-country"
+repository-code: "https://github.com/simpleproducts/iphone-cleaner-app-prices"
+keywords:
+  - "App Store"
+  - "in-app purchases"
+  - "subscription pricing"
+  - "price comparison"
+  - "iPhone"
+  - "iOS"
+  - "storage cleaner apps"
+  - "mobile apps"
