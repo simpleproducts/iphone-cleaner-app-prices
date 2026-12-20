@@ -16,9 +16,10 @@ Malaysia and Saudi Arabia.
 - **The file:** [`iphone-cleaner-app-prices.csv`](iphone-cleaner-app-prices.csv) (UTF-8, comma-separated, one header
   row), the same file as https://spaceclear.app/iphone-cleaner-app-prices.csv. A workflow copies it from there once a
   month when it has changed.
-- **Also on:** [Hugging Face](https://huggingface.co/datasets/SimpleProductsStudio/iphone-cleaner-app-prices) and
-  [Kaggle](https://www.kaggle.com/datasets/simpleproductsllc/iphone-cleaner-app-prices-in-20-countries), copies uploaded on 20 December 2026. The
-  site and this repository have the latest rows.
+- **Also on:** [Hugging Face](https://huggingface.co/datasets/SimpleProductsStudio/iphone-cleaner-app-prices),
+  [Kaggle](https://www.kaggle.com/datasets/simpleproductsllc/iphone-cleaner-app-prices-in-20-countries) and
+  [Zenodo](https://doi.org/10.5281/zenodo.25437241) (DOI 10.5281/zenodo.25437241, for citing), copies uploaded on
+  20 December 2026. The site and this repository have the latest rows.
 
 ## Columns
 
@@ -69,7 +70,7 @@ https://spaceclear.app/iphone-cleaner-app-prices-by-country.
 
 ## Changelog
 
-- **2026-12-20:** Copies on Hugging Face and Kaggle (linked above).
+- **2026-12-20:** Copies on Hugging Face, Kaggle and Zenodo (linked above; Zenodo gives the DOI).
 - **2026-12-11 (re-read):** Every listing read again in all 20 countries. Clever Cleaner's lifetime price fell by about
   half (US $39.99 to $19.99); Cleaner Kit's US item is now "Get Full Access" at $12.99; Cleaner Guru and Cleaner Neat
   are gone from the App Store, so their rows keep the 16 November values.
